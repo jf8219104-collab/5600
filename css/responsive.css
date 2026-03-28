@@ -1,0 +1,35 @@
+@media (max-width: 768px){
+
+    .cards {    
+        flex-direction: column;    
+    }    
+
+    .historia-contenido {    
+        flex-direction: column;    
+    }
+
+    .galeria {
+        flex-direction: column;
+        overflow-x: hidden;
+        align-items: center;
+    }
+
+    .galeria img {
+        width: 90%;
+        margin-bottom: 10px;
+    }
+
+    #menu {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #menu li {
+        margin: 15px 0;
+    }
+
+    .hero div {
+        padding: 15px;
+    }
+}
+
